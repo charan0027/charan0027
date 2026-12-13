@@ -159,9 +159,9 @@ Trained in urban design, sharpened on city data at IIHS, now co-founding a deep-
 
 <!-- STATS:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/charan0027/charan0027/main/assets/stats-dark.svg?v=fee8b389">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/charan0027/charan0027/main/assets/stats-light.svg?v=fee8b389">
-  <img alt="GitHub activity: 15 contributions in the last 12 months, on 2 days. Busiest week: 14 Dec 2025, with 15. 3 public repositories." src="https://raw.githubusercontent.com/charan0027/charan0027/main/assets/stats-light.svg?v=fee8b389" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/charan0027/charan0027/main/assets/stats-dark.svg?v=d3ce6ee6">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/charan0027/charan0027/main/assets/stats-light.svg?v=d3ce6ee6">
+  <img alt="GitHub activity: 16 contributions in the last 12 months, on 3 days. Busiest week: 14 Dec 2025, with 15. 4 public repositories." src="https://raw.githubusercontent.com/charan0027/charan0027/main/assets/stats-light.svg?v=d3ce6ee6" width="100%">
 </picture>
 <!-- STATS:END -->
 
