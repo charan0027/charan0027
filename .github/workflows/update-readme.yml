@@ -1,0 +1,68 @@
+# Keeps the profile README current: the stats card, the latest public activity and blog posts.
+# Runs every 6 hours, on demand (Actions → Update profile README → Run workflow),
+# and whenever this workflow or its scripts change.
+name: Update profile README
+
+on:
+  schedule:
+    - cron: '17 */6 * * *' # every 6 hours, off the hour when GitHub's scheduler is busiest
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/update-readme.yml
+      - .github/scripts/**
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+env:
+  # Your blog's RSS or Atom feed, e.g. https://yourname.substack.com/feed (several: separate with commas).
+  # Add it as a repository variable named BLOG_FEED_URL under Settings → Secrets and variables → Actions → Variables.
+  # Until then, the blog step is skipped and the rest of the workflow runs as usual.
+  BLOG_FEED_URL: ${{ vars.BLOG_FEED_URL }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Latest blog posts
+        if: env.BLOG_FEED_URL != ''
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: ${{ env.BLOG_FEED_URL }}
+          max_post_count: 4
+          template: '- <samp>$date</samp>&ensp;**[$title]($url)**$newline'
+          date_format: 'dd mmm yyyy'
+          tag_post_pre_newline: true
+          remove_duplicates: true
+          enable_keepalive: false # update-profile.mjs keeps the schedule alive instead
+          skip_commit: true # everything is committed together in the last step
+
+      - name: Stats card and activity feed
+        run: node .github/scripts/update-profile.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Commit changes
+        run: |
+          if [ -z "$(git status --porcelain -- README.md assets)" ]; then
+            echo "Profile is already up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md assets
+          git commit -m 'Refresh profile stats and activity'
+          git push || { git pull --rebase && git push; }

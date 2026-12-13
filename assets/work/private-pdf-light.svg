@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none" role="img" aria-labelledby="t d">
+<title id="t">Private PDF</title>
+<desc id="d">Private PDF — a stack of pages with redacted lines beside a crossed-out Wi-Fi symbol and the words “0 requests”.</desc>
+<defs>
+  <pattern id="c2-p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#1F2328" stroke-opacity="0.06" stroke-width="1"/></pattern>
+  <radialGradient id="c2-g" cx="0.5" cy="0.45" r="0.75"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="c2-m"><rect width="640" height="300" fill="url(#c2-g)"/></mask>
+</defs>
+<rect width="640" height="300" fill="url(#c2-p)" mask="url(#c2-m)"/>
+<text x="32" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" letter-spacing="1" text-anchor="start" fill="#CF3F16">02</text>
+<text x="64" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="400" letter-spacing="2" text-anchor="start" fill="#59636E">PRIVACY TOOL</text>
+<defs><clipPath id="pp-c"><path clip-rule="evenodd" d="M0 0H640V300H0ZM96 70h122l28 28v158h-150Z"/></clipPath></defs>
+<g clip-path="url(#pp-c)" stroke-width="1.6" stroke-linejoin="round"><path d="M124 50h150v186h-150Z" stroke="#818B98"/><path d="M110 60h150v186h-150Z" stroke="#59636E"/></g>
+<path d="M96 70h122l28 28v158h-150Z" stroke="#1F2328" stroke-width="1.8" stroke-linejoin="round"/><path d="M218 70v28h28" stroke="#1F2328" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="114" y="96" width="64" height="8" rx="2" fill="#1F2328" fill-opacity="0.8"/><rect x="114" y="122" width="112" height="6" rx="3" fill="#59636E" fill-opacity="0.45"/><rect x="114" y="136" width="96" height="6" rx="3" fill="#59636E" fill-opacity="0.45"/><rect x="114" y="150" width="106" height="10" rx="2" fill="#1F2328" fill-opacity="0.95"/><rect x="114" y="168" width="78" height="6" rx="3" fill="#59636E" fill-opacity="0.45"/><rect x="114" y="182" width="110" height="6" rx="3" fill="#59636E" fill-opacity="0.45"/><rect x="114" y="196" width="60" height="10" rx="2" fill="#1F2328" fill-opacity="0.95"/><rect x="114" y="214" width="100" height="6" rx="3" fill="#59636E" fill-opacity="0.45"/><rect x="114" y="228" width="88" height="6" rx="3" fill="#59636E" fill-opacity="0.45"/>
+<g stroke="#CF3F16" stroke-width="5" stroke-linecap="round" fill="none">
+<path d="M384 138a66 66 0 0 1 92 0"/><path d="M400 156a42 42 0 0 1 60 0"/><path d="M416 173a19 19 0 0 1 28 0"/></g>
+<circle cx="430" cy="188" r="5.5" fill="#CF3F16"/>
+<path d="M378 102L482 202" stroke="#CF3F16" stroke-width="5" stroke-linecap="round"/>
+<text x="430" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" letter-spacing="2" text-anchor="middle" fill="#1F2328">0 REQUESTS</text>
+<text x="32" y="272" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="400" letter-spacing="1.2" text-anchor="start" fill="#59636E">25 TOOLS · 1 FILE · connect-src &#39;none&#39;</text>
+</svg>
