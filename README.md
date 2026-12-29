@@ -32,7 +32,7 @@ Trained in urban design, sharpened on city data at IIHS, now co-founding a deep-
 
 <!-- ACTIVITY:START -->
 <sub><samp>LATEST PUBLIC ACTIVITY</samp></sub><br>
-<sub>Quiet on public repos right now: PlanTrue and Hushnote are being built in private. New public commits, PRs and releases show up here automatically.</sub>
+<sub><samp>29 Dec</samp>&ensp;Pushed to **[Project-Alpha](https://github.com/charan0027/Project-Alpha)** — change1</sub>
 <!-- ACTIVITY:END -->
 
 ## Selected work
@@ -159,9 +159,9 @@ Trained in urban design, sharpened on city data at IIHS, now co-founding a deep-
 
 <!-- STATS:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/charan0027/charan0027/main/assets/stats-dark.svg?v=2832510a">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/charan0027/charan0027/main/assets/stats-light.svg?v=2832510a">
-  <img alt="GitHub activity: 2 contributions in the last 12 months, on 2 days. Busiest week: 13 Dec 2026, with 2. 4 public repositories." src="https://raw.githubusercontent.com/charan0027/charan0027/main/assets/stats-light.svg?v=2832510a" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/charan0027/charan0027/main/assets/stats-dark.svg?v=357444c4">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/charan0027/charan0027/main/assets/stats-light.svg?v=357444c4">
+  <img alt="GitHub activity: 3 contributions in the last 12 months, on 3 days. Busiest week: 13 Dec 2026, with 2. 4 public repositories." src="https://raw.githubusercontent.com/charan0027/charan0027/main/assets/stats-light.svg?v=357444c4" width="100%">
 </picture>
 <!-- STATS:END -->
 
@@ -174,5 +174,5 @@ Open to conversations about **deep-tech and climate ventures**, **construction t
 <sub>Off the keyboard: rowing with the NTU Rowing Club, running ops for the NTU Product Management Club. I speak English, Tamil, Telugu and Hindi.</sub>
 
 <!-- UPDATED:START -->
-<sub><samp>STATS AND ACTIVITY REFRESH EVERY 6 HOURS · LAST CHANGE 27 DEC 2026</samp></sub>
+<sub><samp>STATS AND ACTIVITY REFRESH EVERY 6 HOURS · LAST CHANGE 29 DEC 2026</samp></sub>
 <!-- UPDATED:END -->
